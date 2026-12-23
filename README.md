@@ -1,12 +1,5 @@
 # クリアマネージャー（試作版 v30・公開サイト＋システム画面）
 
-GitHub Pages で表示するためのファイルです。
-
-## 公開のしかた
-1. GitHub で新しいリポジトリを作る（例：`clear-manager-site`）
-2. このフォルダの中身（`index.html`、`.nojekyll`、`robots.txt`、`README.md`）を、リポジトリのいちばん上にアップロードする
-3. リポジトリの「Settings」→「Pages」を開き、「Source」で「Deploy from a branch」、ブランチ「main」、フォルダ「/ (root)」を選んで保存する
-4. 1〜2分ほどで `https://（ユーザー名）.github.io/clear-manager-site/` に表示される
 
 ## 見かた
 - 画面上部の切り替えで「画面一覧」「公開サイト」「タレント」「運営」を表示できます。
